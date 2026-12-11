@@ -5,7 +5,7 @@ const router = express.Router();
 const {
     register,
     login
-} = require("../controllers/authcontroller.js");
+} = require("../controllers/authController.js");
 
 // Route d'inscription
 router.post("/register", register);
