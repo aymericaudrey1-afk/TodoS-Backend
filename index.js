@@ -4,8 +4,8 @@ const cors = require("cors");
 require("dotenv").config();
 
 // Importation des routes
-const authRoutes = require("./routes/authRoutes");
-const todoRoutes = require("./routes/todoRoutes");
+const authRoutes = require("./routes/authRoutes.js");
+const todoRoutes = require("./routes/todoRoutes.js");
 
 // Initialisation de l'application
 const app = express();

@@ -1,5 +1,5 @@
 
-const Todo = require("../models/Todo");
+const Todo = require("../models/Todo.js");
 
 // Créer une tâche
 exports.createTodo = async (req, res) => {
