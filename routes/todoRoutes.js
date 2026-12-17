@@ -8,7 +8,7 @@ const {
     getTodos,
     updateTodo,
     deleteTodo
-} = require("../controllers/todoController.js");
+} = require("../controllers/todocontroller.js");
 
 router.post("/", protect, createTodo);
 router.get("/", protect, getTodos);
